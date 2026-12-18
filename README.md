@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 6 | 8 |
+| 7 | 8 |
 
 ---
 
@@ -14,8 +14,8 @@
 
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (1)
-- [dp](#dp) (1)
-- [greedy](#greedy) (2)
+- [dp](#dp) (2)
+- [greedy](#greedy) (3)
 - [implementation](#implementation) (2)
 - [math](#math) (4)
 - [number theory](#number-theory) (1)
@@ -40,6 +40,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 545C | [Дровосеки](https://codeforces.com/contest/545/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/turgyn-yahya/Codeforces/blob/HEAD/545/C%20-%20%D0%94%D1%80%D0%BE%D0%B2%D0%BE%D1%81%D0%B5%D0%BA%D0%B8/solution.cpp) |
+| 2295C | [Душная задача](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/turgyn-yahya/Codeforces/blob/HEAD/2295/C%20-%20%D0%94%D1%83%D1%88%D0%BD%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0/solution.cpp) |
 
 ### greedy
 
@@ -47,6 +48,7 @@
 |---|---------|------------|----------|
 | 545C | [Дровосеки](https://codeforces.com/contest/545/problem/C) | 1500 | [C++23 (GCC 14-64, msys2)](https://github.com/turgyn-yahya/Codeforces/blob/HEAD/545/C%20-%20%D0%94%D1%80%D0%BE%D0%B2%D0%BE%D1%81%D0%B5%D0%BA%D0%B8/solution.cpp) |
 | 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [C++23 (GCC 14-64, msys2)](https://github.com/turgyn-yahya/Codeforces/blob/HEAD/2259/C%20-%20101/solution.cpp) |
+| 2295C | [Душная задача](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/turgyn-yahya/Codeforces/blob/HEAD/2295/C%20-%20%D0%94%D1%83%D1%88%D0%BD%D0%B0%D1%8F%20%D0%B7%D0%B0%D0%B4%D0%B0%D1%87%D0%B0/solution.cpp) |
 
 ### implementation
 
